@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<title>Bunny Kuan กระต่ายหาแมพ Roblox</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Bunny Kuan กระต่ายแก้มตุ่ยที่ตามดูเพื่อนใน Roblox หาแมพให้เล่นไม่ซ้ำ และคุยเล่นได้">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Mali:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg1:#ffe6ee;--bg2:#e4ecff;--ink:#4a2f30;--paper:#fffaf7;--pink:#f08aa8;--mint:#c9f0e3;--butter:#ffe29a;--sky:#d3e2ff;box-sizing:border-box}
+@media(prefers-color-scheme:dark){:root{--bg1:#2a1d33;--bg2:#1a2038;--ink:#ffe9ef;--paper:#2f2440;--mint:#2f5a52;--butter:#6b5a2a;--sky:#2c3f6b}}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--ink);font:400 17px/1.65 "Mali",system-ui,sans-serif;background:linear-gradient(170deg,var(--bg1),var(--bg2) 70%);overflow-x:hidden;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+h1,h2,h3,.btn{font-family:"Fredoka","Mali",sans-serif}
+a:focus-visible,button:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.float{position:fixed;z-index:0;pointer-events:none;color:var(--pink);opacity:.5;animation:drift 14s ease-in-out infinite}
+.float:nth-of-type(1){left:6%;top:18%;font-size:28px}
+.float:nth-of-type(2){right:8%;top:12%;font-size:20px;animation-delay:-5s}
+.float:nth-of-type(3){left:12%;bottom:14%;font-size:22px;animation-delay:-9s}
+.float:nth-of-type(4){right:14%;bottom:20%;font-size:32px;animation-delay:-2s}
+@keyframes drift{50%{transform:translateY(-22px) rotate(10deg)}}
+main{position:relative;z-index:1;max-width:980px;margin:0 auto;padding:0 20px 60px}
+.hero{display:grid;grid-template-columns:1fr;justify-items:center;text-align:center;padding:48px 0 28px}
+.stage{position:relative;width:min(300px,72vw)}
+.bunny{display:block;width:100%;height:auto;overflow:visible;transform-origin:50% 100%;animation:bob 3.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px) rotate(-1.2deg)}}
+.bubble{position:absolute;left:calc(100% - 28px);top:6%;width:190px;padding:10px 14px;background:var(--paper);border:2.5px solid var(--ink);border-radius:20px 20px 20px 4px;box-shadow:3px 3px 0 var(--ink);font-size:15px;line-height:1.4;text-align:left;transition:opacity .35s}
+.bubble.out{opacity:0}
+h1{font-size:clamp(40px,9vw,68px);line-height:1.05;margin:22px 0 8px;font-weight:700;letter-spacing:.5px}
+.lead{max-width:30em;margin:0 auto 22px;font-size:18px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+.btn{display:inline-block;padding:12px 26px;border:2.5px solid var(--ink);border-radius:16px;background:var(--paper);color:var(--ink);font-size:19px;font-weight:600;text-decoration:none;box-shadow:4px 4px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.btn.main{background:var(--pink);color:#fff;text-shadow:0 1px 0 rgba(74,47,48,.35)}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:6px 6px 0 var(--ink)}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+.hint{margin:14px 0 0;font-size:14px;opacity:.8}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin:40px 0 0;padding:0 4px}
+.card{padding:20px 20px 22px;border:2.5px solid var(--ink);border-radius:22px;box-shadow:4px 4px 0 var(--ink)}
+.card:nth-child(1){background:var(--sky);transform:rotate(-1.6deg)}
+.card:nth-child(2){background:var(--butter);transform:rotate(1.2deg) translateY(8px)}
+.card:nth-child(3){background:var(--mint);transform:rotate(-.8deg)}
+.card .em{font-size:34px;line-height:1}
+.card h3{margin:8px 0 6px;font-size:22px}
+.card p{margin:0;font-size:16px}
+.how{margin:64px auto 0;max-width:640px;padding:24px 26px;background:var(--paper);border:2.5px dashed var(--ink);border-radius:24px}
+.how h2{margin:0 0 10px;font-size:26px}
+.how ol{margin:0;padding-left:1.3em}
+.how li{margin:6px 0}
+.dl{margin:64px 0 0;scroll-margin-top:20px}
+.dl>h2{text-align:center;font-size:30px;margin:0 0 6px}
+.dl>p{text-align:center;margin:0 0 22px}
+.dls{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.dcard{display:flex;flex-direction:column;padding:22px;background:var(--paper);border:2.5px solid var(--ink);border-radius:22px;box-shadow:4px 4px 0 var(--ink)}
+.dcard .em{font-size:38px;line-height:1}
+.dcard h3{margin:8px 0 4px;font-size:23px}
+.dcard p{margin:0 0 16px;font-size:15px;flex:1}
+.dcard .btn{text-align:center;font-size:17px;padding:10px 18px}
+.dcard small{display:block;margin-top:10px;font-size:13px;opacity:.75}
+.steps{margin:36px auto 0;max-width:640px;padding:24px 26px;background:var(--paper);border:2.5px dashed var(--ink);border-radius:24px}
+.steps h2{margin:0 0 10px;font-size:24px}
+.steps h2:not(:first-child){margin-top:22px}
+.steps ol{margin:0;padding-left:1.3em}
+.steps li{margin:6px 0}
+footer{position:relative;z-index:1;text-align:center;padding:10px 20px 36px;font-size:14px;opacity:.8}
+@media(max-width:700px){.bubble{position:static;width:auto;margin:14px auto 0;max-width:260px;border-radius:20px 20px 20px 20px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<span class="float" aria-hidden="true">♥</span><span class="float" aria-hidden="true">♥</span><span class="float" aria-hidden="true">♥</span><span class="float" aria-hidden="true">♥</span>
+<main>
+  <section class="hero">
+    <div class="stage">
+      <svg class="bunny" viewBox="-2 -8 130 170" role="img" aria-label="กระต่ายบันนี้ แก้มรูปหัวใจ ยกมือขึ้นใกล้คาง">
+        <defs><filter id="wob" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="1.8"/></filter></defs>
+        <g filter="url(#wob)" stroke="#4a2f30" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="#fffdfb">
+          <ellipse cx="62" cy="155" rx="39" ry="5.5" fill="#f6d4de" stroke="none" opacity=".9"/>
+          <path d="M40 94C36 108 33 124 36 142C37 153 47 158 54 156C58 154 59 148 60 141C61 148 62 154 66 156C73 158 83 153 84 142C87 124 84 108 80 94Z"/>
+          <path d="M37 128C38 146 46 153 54 153C58 151 59 147 60 141C61 147 62 151 66 153C74 153 82 146 83 128C78 138 66 140 60 134C54 140 42 138 37 128Z" fill="#f8d3dc" stroke="none" opacity=".6"/>
+          <path d="M83 108C90 107 97 111 99 117C100 122 95 125 90 123C87 122 84 121 83 120"/>
+          <path d="M35 48C28 38 27 27 33 21C39 15 46 17 50 23C54 29 57 36 60 42"/>
+          <path d="M39 44C34 36 36 28 41 26C46 26 48 34 47 41C45 45 41 46 39 44Z" fill="#f8c4d1" stroke="none"/>
+          <path d="M85 48C92 38 93 27 87 21C81 15 74 17 70 23C66 29 63 36 60 42"/>
+          <path d="M81 44C86 36 84 28 79 26C74 26 72 34 73 41C75 45 79 46 81 44Z" fill="#f8c4d1" stroke="none"/>
+          <path d="M18 70C16 50 34 40 60 40C86 40 104 50 102 70C104 88 84 99 60 99C36 99 16 88 18 70Z" stroke-width="2.5"/>
+          <path d="M22 80C32 95 88 95 98 80C96 91 82 98 60 98C38 98 24 91 22 80Z" fill="#f8d3dc" stroke="none" opacity=".55"/>
+          <circle cx="34" cy="78" r="11.5" fill="#ffc7d4" stroke="none" opacity=".42"/><circle cx="84" cy="78" r="11.5" fill="#ffc7d4" stroke="none" opacity=".42"/>
+          <g fill="#ffa6bf" stroke="#e8749a" stroke-width="1.5"><path transform="translate(34 78) scale(1.12)" d="M0 -1.5C-1 -5.5 -6.5 -4.5 -6.5 0C-6.5 3.5 -2 6 0 8C2 6 6.5 3.5 6.5 0C6.5 -4.5 1 -5.5 0 -1.5Z"/><path transform="translate(84 78) scale(1.12)" d="M0 -1.5C-1 -5.5 -6.5 -4.5 -6.5 0C-6.5 3.5 -2 6 0 8C2 6 6.5 3.5 6.5 0C6.5 -4.5 1 -5.5 0 -1.5Z"/></g>
+          <path d="M41 81.5l1.2 2.6M44 81l1.2 2.6M88.6 81.5l1.2 2.6M91.6 81l1.2 2.6" fill="none" stroke="#e8749a" stroke-width="1.8"/>
+          <path d="M43.6 65.7Q47 64.2 50.4 66.7M68.6 65.7Q72 64.2 75.4 66.7" fill="none"/>
+          <path d="M56.6 72.4h5.2l-2.6 3.3z" fill="#4a2f30" stroke-width="1.7"/>
+          <path d="M59.2 75.5V82.6M54 85.4Q57.4 82.4 64 84.6" fill="none" stroke-width="2.1"/>
+          <ellipse cx="39.5" cy="108" rx="10.5" ry="8" transform="rotate(-35 39.5 108)"/>
+          <path d="M33 112C38 116 45 114 47 109" fill="none" stroke="#f8c4d1" stroke-width="2.2" opacity=".7"/>
+        </g>
+        <g fill="none" stroke="#f08aa8" stroke-linecap="round"><path d="M100.5 39.5l4-5.5M104.8 43.2l6.4-2.8" stroke-width="3.2"/><path d="M17 94Q13.5 98 16.5 102M22 97.6Q18.6 100 21 103" stroke-width="2.4"/></g>
+      </svg>
+      <div class="bubble" id="bubble" aria-live="polite">ว่าไงเพื่อน! มาแล้วเหรอ</div>
+    </div>
+    <h1>Bunny Kuan</h1>
+    <p class="lead">กระต่ายแก้มตุ่ยที่ตามดูเพื่อนใน Roblox ว่าใครออนไลน์ ใครเข้าแมพอะไร แล้วช่วยหาแมพใหม่ๆ ให้เล่นไม่ซ้ำ</p>
+    <div class="cta">
+      <a class="btn main" href="#download">ดาวน์โหลดแอป</a>
+      <a class="btn" href="app/">เปิดบนเว็บ</a>
+    </div>
+    <p class="hint">มีทั้ง Android, Windows และเว็บ ไม่ขอรหัสผ่าน Roblox</p>
+  </section>
+
+  <section class="cards" aria-label="สิ่งที่บันนี้ทำได้">
+    <div class="card"><div class="em">👀</div><h3>ตามดูเพื่อน</h3><p>เตือนเมื่อเพื่อนออนไลน์ เข้าแมพ เลิกเล่น หรือเปลี่ยนชุด พร้อมไทม์ไลน์ว่าเล่นไปนานแค่ไหน</p></div>
+    <div class="card"><div class="em">🗺️</div><h3>หาแมพให้เล่น</h3><p>พิมพ์ว่า "หาแมพผี" หรือ "แมพแข่งรถ" แล้วบันนี้ค้นทั้ง Roblox ให้ แมพที่เคยโชว์แล้วจะไม่โผล่ซ้ำ</p></div>
+    <div class="card"><div class="em">💬</div><h3>คุยเล่นได้</h3><p>บันนี้มีอารมณ์ งอนได้ ดีใจได้ เปลี่ยนท่าเอง และมีชุดให้แต่งตั้งแต่โจรสลัดถึงยูนิคอร์น</p></div>
+  </section>
+
+  <section class="dl" id="download">
+    <h2>ดาวน์โหลดบันนี้</h2>
+    <p>เลือกเครื่องที่ใช้ได้เลย</p>
+    <div class="dls">
+      <div class="dcard"><div class="em">📱</div><h3>Android</h3><p>ไฟล์ติดตั้ง .apk สำหรับมือถือ Android แตะแล้วติดตั้งได้เลย</p><a class="btn main" href="BunnyKuan.apk" download="BunnyKuan.apk">โหลด .apk</a><small>ต้องอนุญาตติดตั้งจากแหล่งที่ไม่รู้จัก</small></div>
+      <div class="dcard"><div class="em">💻</div><h3>Windows</h3><p>โปรแกรมสำหรับคอม แตกซิปแล้วดับเบิลคลิก Bunny Kuan.exe ใช้ได้ทันที</p><a class="btn main" href="https://github.com/Ryunitento/-Bunny-kuan-cute-dowlond/releases/latest" rel="noopener">โหลดสำหรับ Windows</a><small>ไฟล์ประมาณ 115 MB</small></div>
+      <div class="dcard"><div class="em">🍎</div><h3>iPhone / เว็บ</h3><p>เปิดบนเบราว์เซอร์ แล้วเพิ่มลงหน้าจอโฮมให้เป็นไอคอนแอปได้</p><a class="btn" href="app/">เปิดบนเว็บ</a><small>iPhone ใช้ Safari แล้วกดแชร์ → เพิ่มไปยังหน้าจอโฮม</small></div>
+    </div>
+  </section>
+
+  <section class="steps">
+    <h2>ติดตั้งบน Android</h2>
+    <ol>
+      <li>กด "โหลด .apk" แล้วรอไฟล์โหลดเสร็จ</li>
+      <li>แตะไฟล์ที่โหลดมา ถ้าเครื่องถาม ให้กดอนุญาตติดตั้งจากแหล่งที่ไม่รู้จัก</li>
+      <li>กดติดตั้ง แล้วเปิดแอป ใส่ชื่อ Roblox ในหน้าตั้งค่า เริ่มติดตามเพื่อนได้เลย</li>
+    </ol>
+    <h2>ติดตั้งบน Windows</h2>
+    <ol>
+      <li>กด "โหลดสำหรับ Windows" แล้วโหลดไฟล์ซิปในหน้าที่เปิดขึ้น</li>
+      <li>แตกซิปให้ครบ แล้วดับเบิลคลิก Bunny Kuan.exe</li>
+      <li>ถ้า Windows เตือน ให้กด More info แล้ว Run anyway</li>
+    </ol>
+  </section>
+</main>
+<footer>Bunny Kuan · ทำด้วยแครอทและความขี้เกียจ</footer>
+<script>
+(function(){
+var L=["ว่าไงเพื่อน! มาแล้วเหรอ","หิวแครอทจัง ใครมีบ้าง","เพื่อนออนไลน์ยัง? เดี๋ยวเราหาแมพให้","ง่วงแล้ว... อีกห้านาทีนะ","แก้มตุ่ยนะ ไม่ได้อ้วน","อยากเล่นแมพผีป่ะ เราไม่กลัวหรอก (นิดเดียว)","กดดาวน์โหลดเลย อย่ามัวแต่มองเรา"],i=0,b=document.getElementById("bubble");
+setInterval(function(){b.classList.add("out");setTimeout(function(){i=(i+1)%L.length;b.textContent=L[i];b.classList.remove("out")},350)},4200);
+})();
+</script>
+</body>
+</html>
