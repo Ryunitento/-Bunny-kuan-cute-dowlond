@@ -1,0 +1,9 @@
+{
+  "appId": "com.bunnykuan.app",
+  "appName": "Bunny Kuan",
+  "webDir": "www",
+  "backgroundColor": "#dfe5ef",
+  "plugins": {
+    "CapacitorHttp": { "enabled": true }
+  }
+}
