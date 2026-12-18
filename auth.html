@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<title>กำลังกลับเข้า Bunny Kuan</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#eef1f6;--ink:#1f2638;--cheek:#ff6b57;--sh:#1f2638}
+@media(prefers-color-scheme:dark){:root{--bg:#131824;--ink:#eef1f8;--sh:#080b12}}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center;font:400 16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}
+.btn{display:inline-block;border:2.5px solid var(--ink);border-radius:16px;background:var(--cheek);color:#fff;font-weight:700;font-size:18px;padding:14px 24px;box-shadow:4px 4px 0 var(--sh);text-decoration:none}
+a.s{color:inherit;font-size:14px}
+#err{color:#d6335a}
+</style>
+</head>
+<body>
+<h1 style="margin:0">🐰 Bunny Kuan</h1>
+<p id="msg">กำลังพากลับเข้าแอพ...</p>
+<a class="btn" id="open" href="#">เปิดแอพ Bunny Kuan</a>
+<p id="err"></p>
+<a class="s" id="web" href="bunny_kuan_v4.html">เปิดเป็นเว็บแอพแทน</a>
+<script>
+(function(){
+var q=location.search,p=new URLSearchParams(q);
+if(p.get("error")){document.getElementById("err").textContent="Roblox แจ้งว่า: "+(p.get("error_description")||p.get("error"))}
+if(!p.get("code")&&!p.get("error")){document.getElementById("msg").textContent="หน้านี้ใช้รับการล็อกอินจาก Roblox ให้เปิดจากปุ่ม \"เข้าสู่ระบบด้วย Roblox\" ในแอพ";document.getElementById("open").style.display="none";return}
+var base=location.href.replace(/[^\/]*$/,"");
+var scheme="bunnykuan://auth"+q;
+var intent="intent://auth"+q+"#Intent;scheme=bunnykuan;package=com.bunnykuan.app;S.browser_fallback_url="+encodeURIComponent(base+"index.html")+";end";
+var isAndroid=/Android/i.test(navigator.userAgent);
+var url=isAndroid?intent:scheme;
+document.getElementById("open").href=url;
+/* ถ้าล็อกอินที่เว็บแอพ (ไม่ใช่แอพ APK) ให้ส่งต่อไปหน้าเว็บแอพพร้อมรหัส */
+document.getElementById("web").href=base+"bunny_kuan_v4.html"+q;
+setTimeout(function(){try{location.href=url}catch(e){}},400);
+})();
+</script>
+</body>
+</html>
