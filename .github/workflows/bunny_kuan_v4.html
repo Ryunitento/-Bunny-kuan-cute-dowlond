@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [bunny_kuan_v2.html]
+    paths: [bunny_kuan_v4.html]
 permissions:
   contents: write
 jobs:
@@ -21,7 +21,7 @@ jobs:
       - name: Prepare web app
         run: |
           mkdir www
-          cp bunny_kuan_v2.html www/index.html
+          cp bunny_kuan_v4.html www/index.html
           cp icon.svg www/icon.svg
       - name: Create Android project
         run: |
