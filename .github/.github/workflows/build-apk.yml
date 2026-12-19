@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [bunny_kuan_v4.html]
+    paths: [bunny_kuan_v5.html, icon-512.png, icon.svg]
 permissions:
   contents: write
 jobs:
@@ -21,7 +21,7 @@ jobs:
       - name: Prepare web app
         run: |
           mkdir www
-          cp bunny_kuan_v4.html www/index.html
+          cp bunny_kuan_v5.html www/index.html
           cp icon.svg www/icon.svg
       - name: Create Android project
         run: |
@@ -53,4 +53,5 @@ jobs:
           git config user.email "actions@github.com"
           git add BunnyKuan.apk
           git commit -m "Build APK [skip ci]" || exit 0
+          git pull --rebase origin main || true
           git push
